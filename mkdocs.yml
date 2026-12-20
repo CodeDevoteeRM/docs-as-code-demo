@@ -1,0 +1,7 @@
+site_name: Docs-as-Code Demo
+theme:
+  name: material
+nav:
+  - Главная: index.md
+  - Архитектура: architecture.md
+  - Гайд по API: api-guide.md

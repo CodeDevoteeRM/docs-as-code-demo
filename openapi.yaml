@@ -1,0 +1,33 @@
+openapi: 3.0.3
+info:
+  title: Demo API
+  version: 1.0.0
+  description: Пример API для курса по документации
+paths:
+  /:
+    get:
+      summary: Корневой эндпоинт
+      responses:
+        '200':
+          description: Успешный ответ
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+  /items/{item_id}:
+    get:
+      summary: Получить элемент
+      parameters:
+        - name: item_id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Элемент найден
+        '404':
+          description: Элемент не найден
