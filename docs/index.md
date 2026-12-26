@@ -3,5 +3,10 @@
 Пример проекта для курса по документации.
 
 ## Быстрый старт
-pip install fastapi uvicorn mkdocs
+
+```bash
+pip install fastapi uvicorn
 uvicorn main:app --reload
+```
+
+Откройте http://localhost:8000/docs — увидите интерактивную документацию Swagger UI.
